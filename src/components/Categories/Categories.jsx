@@ -37,16 +37,32 @@ export default function Categories() {
     const ctx = gsap.context(() => {
       const mm = gsap.matchMedia();
 
-      gsap.from("#child", {
-        x: 200,
-        opacity: 0,
-        duration: 1,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: "#child",
-          start: "bottom bottom",
-          toggleActions: "play none none reverse",
-        },
+      mm.add("(max-width: 819px)", () => {
+        gsap.from("#child", {
+          x: 200,
+          opacity: 0,
+          duration: 1,
+          ease: "power3.out",
+          scrollTrigger: {
+            trigger: "#child",
+            start: "top 80%",
+            toggleActions: "play none none reverse",
+          },
+        });
+      });
+
+      mm.add("(min-width: 820px)", () => {
+        gsap.from("#child", {
+          x: 200,
+          opacity: 0,
+          duration: 1,
+          ease: "power3.out",
+          scrollTrigger: {
+            trigger: "#child",
+            start: "bottom bottom",
+            toggleActions: "play none none reverse",
+          },
+        });
       });
     }, containerRef.current);
 

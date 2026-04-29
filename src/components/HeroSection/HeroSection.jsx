@@ -54,8 +54,13 @@ export default function HeroSection() {
 
   return (
     <div
-      className="relative pb-10 sm:pb-0 sm:h-auto
-        lg:md:h-[calc(100vh-232px)] overflow-hidden"
+      id="hero-section"
+      className={`relative ${
+        i18n.language === "en"
+          ? "h-[calc(100vh-130px)]"
+          : "h-[calc(100vh-80px)]"
+      }
+       sm:pb-0 sm:h-auto lg:h-[calc(100vh-232px)] overflow-hidden`}
     >
       <div className="container mx-auto h-full">
         <AnimatePresence mode="wait" initial={true}>
@@ -71,7 +76,7 @@ export default function HeroSection() {
                 exit={{ y: 100, opacity: 0 }}
                 transition={{ duration: 0.6, ease: "easeInOut" }}
                 className="relative flex flex-col items-center lg:items-start gap-y-2 w-fit mx-auto
-              lg:mx-0 duration-0"
+                lg:mx-0 duration-0"
               >
                 <img
                   src={Effect}
@@ -85,9 +90,9 @@ export default function HeroSection() {
 
                 {index === 0 ? (
                   <h1
-                    className={`text-[2.2rem] sm:text-[2.5rem] md:text-[2.8rem] lg:text-[3.3rem]
-                w-80 sm:w-96 md:w-[480px] text-TB dark:text-white font-bold text-center
-                lg:text-start ${i18n.language === "de" ? "lg:w-[550px]" : "lg:w-[500px]"}`}
+                    className={`text-[2.2rem] sm:text-[2.5rem] md:text-[2.8rem] xl:text-[3.3rem]
+                    w-80 sm:w-96 md:w-[480px] text-TB dark:text-white font-bold text-center
+                    lg:text-start ${i18n.language === "de" ? "lg:w-[525px]" : "lg:w-[500px]"}`}
                   >
                     <Trans
                       i18nKey={slidesArray[index].text}
@@ -98,9 +103,9 @@ export default function HeroSection() {
                   </h1>
                 ) : (
                   <p
-                    className={`text-[2.2rem] sm:text-[2.5rem] md:text-[2.8rem] lg:text-[3.3rem]
-                w-80 sm:w-96 md:w-[480px] text-TB dark:text-white font-bold text-center
-                lg:text-start ${i18n.language === "de" ? "lg:w-[550px]" : "lg:w-[500px]"}`}
+                    className={`text-[2.2rem] sm:text-[2.5rem] md:text-[2.8rem] xl:text-[3.3rem]
+                    w-80 sm:w-96 md:w-[480px] text-TB dark:text-white font-bold text-center
+                    lg:text-start ${i18n.language === "de" ? "lg:w-[525px]" : "lg:w-[500px]"}`}
                   >
                     <Trans
                       i18nKey={slidesArray[index].text}

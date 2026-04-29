@@ -1,6 +1,7 @@
 import Categories from "../components/Categories/Categories";
 import CategoryImage from "../components/CategoryImage/CategoryImage";
 import CategoryText from "../components/CategoryText/CategoryText";
+import DOTDText from "../components/DOTDText/DOTDText";
 import HeroSection from "../components/HeroSection/HeroSection";
 import Navbar from "../components/Navbar/Navbar";
 
@@ -17,14 +18,20 @@ export default function HomePage() {
 
       <main className="overflow-hidden">
         <section id="categories-section">
-          <div className="container mx-auto px-4 py-20 flex items-center">
+          <div className="container mx-auto px-4 py-20 lg:py-28 flex items-center">
             <CategoryImage />
 
-            <div className="relative w-full h-96 xl:h-[480px]">
+            <div className="relative w-full lg:h-96 xl:h-[480px]">
               <CategoryText />
 
               <Categories />
             </div>
+          </div>
+        </section>
+
+        <section id="day-of-the-deal-section">
+          <div className="container mx-auto px-4 py-20 lg:py-28 flex justify-center">
+            <DOTDText />
           </div>
         </section>
       </main>

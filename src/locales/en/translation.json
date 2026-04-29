@@ -34,5 +34,21 @@
         "snacks": "Snacks",
         "exploreCategories1": "Explore",
         "exploreCategories2": "Categories"
+    },
+    "dayOfTheDealSection": {
+        "text": "Day of the <1>deal</1>",
+        "secondaryText": "Don’t wait. The time will never be just right."
+    },
+    "productsCategory": {
+        "chocos": "Chocos",
+        "fruits": "Fruits",
+        "juice": "Juice",
+        "leaves": "Leaves",
+        "snacks": "Snacks",
+        "spices": "Spices",
+        "vegetable": "Vegetable",
+        "tuberRoot": "Tuber Root",
+        "chips": "Chips",
+        "sauces": "Sauces "
     }
 }

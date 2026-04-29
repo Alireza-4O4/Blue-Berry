@@ -34,5 +34,21 @@
         "snacks": "Snacks",
         "exploreCategories1": "Kategorien",
         "exploreCategories2": "Erkunden"
+    },
+    "dayOfTheDealSection": {
+        "text": "Tag des <1>Angebots</1>",
+        "secondaryText": "Warte nicht. Die Zeit wird nie genau richtig sein."
+    },
+    "productsCategories": {
+        "chocos": "Chocos",
+        "fruits": "Früchte",
+        "juice": "Saft",
+        "leaves": "Blätter",
+        "snacks": "Knabbereien",
+        "spices": "Gewürze",
+        "vegetable": "Gemüse",
+        "tuberRoot": "Knollen & Wurzeln",
+        "chips": "Chips",
+        "sauces": "Soßen "
     }
 }

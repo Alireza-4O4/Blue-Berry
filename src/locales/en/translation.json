@@ -1,0 +1,38 @@
+{
+    "links": {
+        "home": "Home",
+        "blog": "Blog",
+        "shop": "Shop",
+        "faq": "FAQ",
+        "about": "About",
+        "contact": "Contact"
+    },
+    "user": {
+        "login": "Login",
+        "account": "Account",
+        "wishlist": "Wishlist",
+        "cart": "Cart",
+        "items": "Items"
+    },
+    "searchInputPlaceholder": "Search Products...",
+    "heroSection": {
+        "text1": "Explore <1>Healthy</1> & Fresh Fruits",
+        "text2": "Explore <1>Warm</1> Fast Food & Snacks",
+        "text3": "Explore <1>Organic</1> & Fresh Vegetables",
+        "discountText1": "Flat 30% off",
+        "discountText2": "Flat 20% off",
+        "discountText3": "Flat 30% off",
+        "btnText": "Shop now"
+    },
+    "categories": {
+        "items": "Items",
+        "vegetables": "Vegetables",
+        "fruits": "Fruits",
+        "coldDrinks": "Cold Drinks",
+        "bakery": "Bakery",
+        "fastFood": "Fast Food",
+        "snacks": "Snacks",
+        "exploreCategories1": "Explore",
+        "exploreCategories2": "Categories"
+    }
+}

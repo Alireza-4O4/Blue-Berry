@@ -1,0 +1,38 @@
+{
+    "links": {
+        "home": "Startseite",
+        "blog": "Blog",
+        "shop": "Geschäft",
+        "faq": "FAQ",
+        "about": "Über uns",
+        "contact": "Kontakt"
+    },
+    "user": {
+        "login": "Anmelden",
+        "account": "Mein Konto",
+        "wishlist": "Wunschliste",
+        "cart": "Warenkorb",
+        "items": "Artikel"
+    },
+    "searchInputPlaceholder": "Produkte suchen...",
+    "heroSection": {
+        "text1": "Entdecke <1>gesunde</1> und frische Früchte",
+        "text2": "Entdecke <1>warmes</1> Fast Food und Snacks",
+        "text3": "Entdecke <1>biologische</1> und frische Gemüse",
+        "discountText1": "30 % Rabatt",
+        "discountText2": "20 % Rabatt",
+        "discountText3": "30 % Rabatt",
+        "btnText": "Jetzt shoppen"
+    },
+    "categories": {
+        "items": "Artikel",
+        "vegetables": "Gemüse",
+        "fruits": "Obst",
+        "coldDrinks": "Kaltgetränke",
+        "bakery": "Bäckerei",
+        "fastFood": "Fast Food",
+        "snacks": "Snacks",
+        "exploreCategories1": "Kategorien",
+        "exploreCategories2": "Erkunden"
+    }
+}

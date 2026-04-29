@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    transition: all 200ms;
+  }
+}
+
+@layer components {
+  .text-stroke {
+    -webkit-text-stroke: 0.6px #7777776e;
+  }
+}

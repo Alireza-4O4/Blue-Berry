@@ -81,7 +81,7 @@ export default function HeroSection() {
                 <img
                   src={Effect}
                   alt="hero-section-effect"
-                  className="absolute -top-2 -right-4 w-10 md:-right-6 md:w-auto select-none"
+                  className="absolute -top-0 -right-2 w-8 md:-right-6 md:w-auto select-none"
                 />
 
                 <span className="text-secondary dark:text-secondary-D text-xl">

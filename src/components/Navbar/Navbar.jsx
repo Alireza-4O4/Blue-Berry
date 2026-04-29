@@ -1,21 +1,39 @@
+import NavLinks from "../NavLinks/NavLinks";
+import Logo from "../Logo/Logo";
+import NavLocation from "../NavLocation/NavLocation";
+import ToggleTheme from "../ToggleTheme/ToggleTheme";
+
 import {
   AiOutlineUser,
   AiOutlineStar,
   AiOutlineShoppingCart,
   AiOutlineMenu,
   AiOutlineSearch,
+  AiOutlineClose,
 } from "react-icons/ai";
 import { useTranslation } from "react-i18next";
-import NavLinks from "../NavLinks/NavLinks";
-import Logo from "../Logo/Logo";
-import NavLocation from "../NavLocation/NavLocation";
-import ToggleTheme from "../ToggleTheme/ToggleTheme";
+import { AnimatePresence, motion } from "framer-motion";
+import { useEffect, useState } from "react";
+import Overlay from "../Overlay/Overlay";
 
 export default function Navbar() {
   const { t, i18n } = useTranslation();
+  const [menu, setMenu] = useState(false);
+
+  useEffect(() => {
+    if (menu) {
+      window.document.documentElement.classList.add("overflow-hidden");
+    } else {
+      window.document.documentElement.classList.remove("overflow-hidden");
+    }
+  }, [menu]);
 
   const changeLanguageHandler = (lng) => {
     i18n.changeLanguage(lng);
+  };
+
+  const closeMenu = () => {
+    setMenu(false);
   };
 
   return (
@@ -126,7 +144,10 @@ export default function Navbar() {
               </div>
             </span>
 
-            <span className="text-primary text-[26px] md:text-[28px] lg:hidden cursor-pointer">
+            <span
+              className="text-primary text-[26px] md:text-[28px] lg:hidden cursor-pointer"
+              onClick={() => setMenu(true)}
+            >
               <AiOutlineMenu />
             </span>
           </div>
@@ -146,6 +167,73 @@ export default function Navbar() {
           </div>
         </div>
       </div>
+
+      <AnimatePresence>
+        {menu && (
+          <>
+            <motion.div
+              initial={{ x: "-100%" }}
+              animate={{ x: 0 }}
+              exit={{ x: "-100%" }}
+              transition={{ duration: 0.3, ease: "easeInOut" }}
+              className="fixed z-40 top-0 bottom-0 w-72 bg-white dark:bg-body duration-0
+              px-4 py-8 flex flex-col gap-y-10"
+            >
+              <div className="flex items-end justify-between">
+                <h3 className="text-TB dark:text-white font-semibold text-xl">
+                  Menu
+                </h3>
+
+                <span className="p-0.5">
+                  <AiOutlineClose
+                    className="text-red-500 dark:text-red-600 text-2xl"
+                    onClick={closeMenu}
+                  />
+                </span>
+              </div>
+
+              <span className="h-px w-full inlint-block bg-TB/15 dark:bg-box-border-D"></span>
+
+              <NavLinks />
+
+              <span className="h-px w-full inlint-block bg-TB/15 dark:bg-box-border-D"></span>
+
+              <div className="flex items-center gap-x-4">
+                <ToggleTheme />
+
+                <div
+                  className="shrink-0 h-12 w-16 lg:w-20 border-2 border-TB/15
+                  dark:border-box-border-D rounded-lg flex items-center overflow-hidden"
+                >
+                  <span
+                    className={`cursor-pointer h-full w-full flex justify-center items-center ${
+                      i18n.language === "en"
+                        ? "bg-primary text-white"
+                        : "bg-transparent text-TB dark:text-white"
+                    }`}
+                    onClick={() => changeLanguageHandler("en")}
+                  >
+                    En
+                  </span>
+
+                  <span
+                    className={`cursor-pointer h-full w-full flex justify-center items-center ${
+                      i18n.language === "de"
+                        ? "bg-primary text-white"
+                        : "bg-transparent text-TB dark:text-white"
+                    }`}
+                    onClick={() => changeLanguageHandler("de")}
+                  >
+                    De
+                  </span>
+                </div>
+              </div>
+            </motion.div>
+
+            <Overlay click={closeMenu} />
+          </>
+        )}
+      </AnimatePresence>
     </nav>
   );
 }

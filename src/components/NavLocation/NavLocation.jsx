@@ -54,7 +54,11 @@ export default function NavLocation() {
       ref={containerRef}
       className={`relative w-64 h-12 rounded-lg border-2 flex flex-col justify-center gap-y-4
         bg-white dark:bg-body cursor-pointer 
-        ${dropdown ? "border-TB/40 dark:border-box-border-D" : "border-TB/15 dark:border-box-border-D/65"}`}
+        ${
+          dropdown
+            ? "border-TB/40 dark:border-box-border-D"
+            : "border-TB/15 dark:border-box-border-D/65"
+        }`}
     >
       <div
         className="flex items-center justify-between h-full px-2.5"

@@ -16,8 +16,8 @@ export default function NavLinks() {
   ];
 
   return (
-    <ul className="flex items-center gap-x-8">
-      <MdOutlinePages className="text-primary text-3xl" />
+    <ul className="flex flex-col gap-y-6 lg:flex-row lg:items-center lg:gap-x-8">
+      <MdOutlinePages className="text-primary text-3xl hidden lg:block" />
 
       {linksArray.map((link) => {
         return (

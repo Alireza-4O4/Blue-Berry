@@ -41,7 +41,7 @@ export default function Categories() {
         gsap.from("#child", {
           x: 200,
           opacity: 0,
-          duration: 1,
+          duration: 0.6,
           ease: "power3.out",
           scrollTrigger: {
             trigger: "#child",
@@ -55,7 +55,7 @@ export default function Categories() {
         gsap.from("#child", {
           x: 200,
           opacity: 0,
-          duration: 1,
+          duration: 0.6,
           ease: "power3.out",
           scrollTrigger: {
             trigger: "#child",

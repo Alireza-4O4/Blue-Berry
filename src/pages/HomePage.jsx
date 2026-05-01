@@ -4,6 +4,9 @@ import CategoryText from "../components/CategoryText/CategoryText";
 import DOTDText from "../components/DOTDText/DOTDText";
 import HeroSection from "../components/HeroSection/HeroSection";
 import Navbar from "../components/Navbar/Navbar";
+import OrganicComponent from "../components/OrganicComponent/OrganicComponent";
+import Services from "../components/Services/Services";
+import SpecialCategories from "../components/SpecialCategories/SpecialCategories";
 
 export default function HomePage() {
   return (
@@ -18,7 +21,10 @@ export default function HomePage() {
 
       <main className="overflow-hidden">
         <section id="categories-section">
-          <div className="container mx-auto px-4 py-20 lg:py-28 flex items-center">
+          <div
+            className="container mx-auto px-4 sm:px-14 md:px-10 lg:px-4 py-20 
+            lg:py-28 flex items-center"
+          >
             <CategoryImage />
 
             <div className="relative w-full lg:h-96 xl:h-[480px]">
@@ -29,9 +35,31 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section id="day-of-the-deal-section">
-          <div className="container mx-auto px-4 py-20 lg:py-28 flex justify-center">
+        {/* <section id="day-of-the-deal-section">
+          <div className="container mx-auto px-4 py-20 lg:py-28">
             <DOTDText />
+
+            <DOTDProducts />
+          </div>
+        </section> */}
+
+        <section id="special-categories-section">
+          <div className="container mx-auto px-4 sm:px-14 md:px-10 lg:px-4 py-20 lg:py-28">
+            <SpecialCategories />
+          </div>
+        </section>
+
+        <section id="organic-section">
+          <div className="py-20 lg:py-28">
+            <div className="relative">
+              <OrganicComponent />
+            </div>
+          </div>
+        </section>
+
+        <section id="special-categories-section">
+          <div className="container mx-auto px-4 sm:px-14 md:px-10 lg:px-4 py-20 lg:py-28">
+            <Services />
           </div>
         </section>
       </main>

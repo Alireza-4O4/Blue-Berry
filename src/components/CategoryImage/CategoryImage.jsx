@@ -15,7 +15,7 @@ export default function CategoryImage() {
       gsap.from(containerRef.current, {
         x: -200,
         opacity: 0,
-        duration: 1,
+        duration: 0.6,
         ease: "power3.out",
         scrollTrigger: {
           trigger: containerRef.current,

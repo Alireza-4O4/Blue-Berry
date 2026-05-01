@@ -50,5 +50,39 @@
         "tuberRoot": "Knollen & Wurzeln",
         "chips": "Chips",
         "sauces": "Soßen "
+    },
+    "specialCategories": {
+        "box1": {
+            "text1": "Leckere Snacks & Fast Food",
+            "text2": "Der Geschmack von etwas Besonderem"
+        },
+        "box2": {
+            "text1": "Frisches Obst & Gemüse",
+            "text2": "Eine gesunde Mahlzeit für alle"
+        },
+        "btnText": "Jetzt shoppen"
+    },
+    "organicSection": {
+        "discount": "25% Rabatt",
+        "text": "Frisches & Bio-Gemüse",
+        "btnText": "Jetzt Shoppen"
+    },
+    "services": {
+        "box1": {
+            "text1": "Kostenfreie Lieferung",
+            "text2": "Kostenfreie Lieferung für alle US-Bestellungen über $200"
+        },
+        "box2": {
+            "text1": "24 Stunden × 7 Tage Support",
+            "text2": "Kontaktieren Sie uns 24 Stunden täglich, 7 Tage die Woche"
+        },
+        "box3": {
+            "text1": "30-Tage-Rückgaberecht",
+            "text2": "Einfacher Umtausch innerhalb von 30 Tagen"
+        },
+        "box4": {
+            "text1": "Sichere Zahlung",
+            "text2": "Kontaktieren Sie uns 24 Stunden täglich, 7 Tage die Woche"
+        }
     }
 }

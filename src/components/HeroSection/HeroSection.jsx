@@ -116,7 +116,10 @@ export default function HeroSection() {
                   </p>
                 )}
 
-                <PrimaryButton type={"button"} className={"py-2 px-4"}>
+                <PrimaryButton
+                  type={"button"}
+                  className={"py-2 px-4 dark:text-secondary-D"}
+                >
                   {t("heroSection.btnText")}
                 </PrimaryButton>
               </motion.div>

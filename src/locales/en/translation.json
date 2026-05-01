@@ -50,5 +50,39 @@
         "tuberRoot": "Tuber Root",
         "chips": "Chips",
         "sauces": "Sauces "
+    },
+    "specialCategories": {
+        "box1": {
+            "text1": "Tasty Snack & Fast Food",
+            "text2": "The Flavour of something special"
+        },
+        "box2": {
+            "text1": "Fresh Fruits & Vegetables",
+            "text2": "A healthy meal for every one"
+        },
+        "btnText": "Shop now"
+    },
+    "organicSection": {
+        "discount": "25% off",
+        "text": "Fresh & Organic Vegetables",
+        "btnText": "Shop Now"
+    },
+    "services": {
+        "box1": {
+            "text1": "Free Shipping",
+            "text2": "Free shipping on all Us order or above $200"
+        },
+        "box2": {
+            "text1": "24×7 Support",
+            "text2": "Contact us 24 hours a day 7 days a week"
+        },
+        "box3": {
+            "text1": "30 Days Returnt",
+            "text2": "Simply return it within 30 days for an exchange"
+        },
+        "box4": {
+            "text1": "Payment Secure",
+            "text2": "Contact us 24 hours a day 7 days a week"
+        }
     }
 }

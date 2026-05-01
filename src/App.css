@@ -6,6 +6,16 @@
   * {
     transition: all 200ms;
   }
+
+  .light-select::selection {
+    background-color: #22252f;
+    color: white;
+  }
+
+  .dark-select::selection {
+    background-color: white;
+    color: #22252f;
+  }
 }
 
 @layer components {

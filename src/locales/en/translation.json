@@ -74,7 +74,7 @@
         },
         "box2": {
             "text1": "24×7 Support",
-            "text2": "Contact us 24 hours a day 7 days a week"
+            "text2": "Contact us 24 hours a day, 7 days a week"
         },
         "box3": {
             "text1": "30 Days Returnt",
@@ -82,7 +82,32 @@
         },
         "box4": {
             "text1": "Payment Secure",
-            "text2": "Contact us 24 hours a day 7 days a week"
+            "text2": "Contact us 24 hours a day, 7 days a week"
         }
+    },
+    "topVendors": {
+        "text": "Top <1>Vendors</1>",
+        "secondaryText": "Discover Our Trusted Partners: Excllence & Reliability in Every choice",
+        "box1": {
+            "title": "Mario Fashion Pvt. Ltd."
+        },
+        "box2": {
+            "title": "Mira Fashion Pvt. Ltd."
+        },
+        "box3": {
+            "title": "Ealna Fashion Pvt. Ltd."
+        },
+        "box4": {
+            "title": "Mario Fashion Pvt. Ltd."
+        },
+        "fruits": "Fruits",
+        "vegetables": "Vegetables",
+        "snacks": "Snacks",
+        "sales": "Sales"
+    },
+    "managerSection": {
+        "managerName": "Isabella Oliver",
+        "manager": "Manager",
+        "description": "We're thrilled that you've visited our store! We're committed to providing you with the best products at high quality and affordable prices. We believe that your satisfaction with your purchase is our top priority. If you have any questions or need assistance, please don't hesitate to contact us. We're always here to help and strive to make your shopping experience the best it can be."
     }
 }

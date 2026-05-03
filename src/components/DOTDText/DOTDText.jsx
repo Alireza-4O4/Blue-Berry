@@ -52,7 +52,7 @@ export default function DOTDText() {
     >
       <h2
         id="DOTD-text"
-        className="text-3xl font-bold text-center text-TB dark:text-white duration-0"
+        className="text-[33px] font-bold text-center text-TB dark:text-white duration-0"
       >
         <Trans
           i18nKey={"dayOfTheDealSection.text"}

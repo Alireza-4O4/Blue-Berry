@@ -84,5 +84,30 @@
             "text1": "Sichere Zahlung",
             "text2": "Kontaktieren Sie uns 24 Stunden täglich, 7 Tage die Woche"
         }
+    },
+    "topVendors": {
+        "text": "Top-<1>Anbieter</1>",
+        "secondaryText": "Entdecken Sie unsere vertrauenswürdigen Partner: Exzellenz und Zuverlässigkeit bei jeder Wahl",
+        "box1": {
+            "title": "Mario Fashion Pvt. Ltd."
+        },
+        "box2": {
+            "title": "Mira Fashion Pvt. Ltd."
+        },
+        "box3": {
+            "title": "Ealna Fashion Pvt. Ltd."
+        },
+        "box4": {
+            "title": "Mario Fashion Pvt. Ltd."
+        },
+        "fruits": "Früchte",
+        "vegetables": "Gemüse",
+        "snacks": "Snacks",
+        "sales": "Verkauf"
+    },
+    "managerSection": {
+        "managerName": "Isabella Oliver",
+        "manager": "Manager",
+        "description": "Wir freuen uns sehr, dass Sie unseren Shop besuchen! Wir bemühen uns, Ihnen die besten Produkte in hoher Qualität und zu fairen Preisen anzubieten. Wir glauben, dass Ihre Zufriedenheit mit Ihrem Kauf unser wichtigstes Ziel ist. Wenn Sie Fragen haben oder Hilfe benötigen, zögern Sie bitte nicht, uns zu kontaktieren. Wir sind immer bereit, Ihnen zu helfen und bemühen uns, Ihr Einkaufserlebnis zu einem unvergesslichen Erlebnis zu machen."
     }
 }

@@ -46,12 +46,28 @@ export default function Services() {
     const ctx = gsap.context((self) => {
       const mm = gsap.matchMedia();
 
-      mm.add("(max-width: 1023px)", () => {
+      mm.add("(max-width: 767px)", () => {
         gsap.utils.toArray(".services-box").forEach((box, i) => {
           gsap.from(box, {
             scrollTrigger: {
               trigger: box,
-              start: "top 5%",
+              start: i === 3 ? "bottom 20%" : "bottom 30%",
+              toggleActions: "play none none reverse",
+            },
+            x: i % 2 === 0 ? -150 : 150,
+            opacity: 0,
+            ease: "power3.out",
+            duration: 0.6,
+          });
+        });
+      });
+
+      mm.add("(min-width: 768px) and (max-width: 1023px)", () => {
+        gsap.utils.toArray(".services-box").forEach((box, i) => {
+          gsap.from(box, {
+            scrollTrigger: {
+              trigger: box,
+              start: "bottom 20%",
               toggleActions: "play none none reverse",
             },
             x: i % 2 === 0 ? -150 : 150,
@@ -93,7 +109,7 @@ export default function Services() {
           <div
             key={item.id}
             className="services-box rounded-3xl p-8 bg-transparent border border-TB/15
-          dark:border-box-border-D flex flex-col items-center gap-y-2 duration-0"
+          dark:border-box-border-D flex flex-col justify-center items-center gap-y-2 duration-0"
           >
             <img src={item.src} alt={`service-${item.id}`} className="w-16" />
 

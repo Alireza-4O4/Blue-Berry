@@ -43,7 +43,7 @@ export default function Services() {
   ];
 
   useEffect(() => {
-    const ctx = gsap.context((self) => {
+    const ctx = gsap.context(() => {
       const mm = gsap.matchMedia();
 
       mm.add("(max-width: 767px)", () => {
@@ -111,7 +111,11 @@ export default function Services() {
             className="services-box rounded-3xl p-8 bg-transparent border border-TB/15
           dark:border-box-border-D flex flex-col justify-center items-center gap-y-2 duration-0"
           >
-            <img src={item.src} alt={`service-${item.id}`} className="w-16" />
+            <img
+              src={item.src}
+              alt={`service-${item.id}`}
+              className="w-16 select-none"
+            />
 
             <h3 className="text-TB dark:text-white text-center text-xl">
               {t(item.title)}

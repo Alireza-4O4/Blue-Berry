@@ -82,7 +82,7 @@ export default function TopVendors() {
         gsap.from(self.selector(".vendor-box"), {
           scrollTrigger: {
             trigger: containerRef.current,
-            start: "bottom 30%",
+            start: "bottom 50%",
             toggleActions: "play none none reverse",
           },
           opacity: 0,
@@ -93,17 +93,38 @@ export default function TopVendors() {
       });
 
       mm.add("(min-width: 1024px)", () => {
-        gsap.from(self.selector("#images-parent"), {
+        const tl = gsap.timeline({
           scrollTrigger: {
             trigger: "#images-parent",
             start: "bottom bottom",
             toggleActions: "play none none reverse",
           },
+        });
+
+        tl.from(self.selector("#vendor-images-elem"), {
           opacity: 0,
           x: -150,
           ease: "power3.out",
           duration: 0.6,
         });
+
+        tl.from(self.selector("#right-vendor-effect"), {
+          opacity: 0,
+          x: 200,
+          ease: "power3.out",
+          duration: 0.3,
+        });
+
+        tl.from(
+          self.selector("#left-vendor-effect"),
+          {
+            opacity: 0,
+            x: -200,
+            ease: "power3.out",
+            duration: 0.3,
+          },
+          "<",
+        );
 
         gsap.from(self.selector(".vendor-box"), {
           scrollTrigger: {
@@ -135,19 +156,20 @@ export default function TopVendors() {
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.9 }}
             transition={{ duration: 0.2 }}
-            className="duration-0 sm:flex sm:justify-center"
+            className="duration-0 sm:flex sm:justify-center mx-auto"
           >
             <div
+              id="left-vendor-effect"
               className="w-3 h-96 md:h-[550px] rounded-l-3xl bg-primary sm:block hidden
-              lg:h-96 xl:h-[490px]"
+              lg:h-96 xl:h-[490px] duration-0"
             ></div>
 
-            <div className="relative">
+            <div id="vendor-images-elem" className="relative w-fit duration-0">
               <img
                 src={topVendorsImagesArray[index].mainImg}
                 alt={`main-image-${index + 1}`}
                 className="rounded-3xl sm:rounded-none h-96 md:h-[550px] object-cover
-              lg:h-96 xl:h-[490px] select-none"
+                lg:h-96 xl:h-[490px] select-none"
               />
 
               <img
@@ -158,8 +180,9 @@ export default function TopVendors() {
             </div>
 
             <div
+              id="right-vendor-effect"
               className="w-3 h-96 md:h-[550px] rounded-r-3xl bg-primary sm:block hidden
-              lg:h-96 xl:h-[490px]"
+              lg:h-96 xl:h-[490px] duration-0"
             ></div>
           </motion.div>
         </AnimatePresence>

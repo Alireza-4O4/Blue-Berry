@@ -72,7 +72,7 @@ export default function ManagerComponent() {
         gsap.from(self.selector("#image-parent"), {
           scrollTrigger: {
             trigger: "#image-parent",
-            start: "bottom bottom",
+            start: "top 75%",
             toggleActions: "play none none reverse",
           },
           opacity: 0,
@@ -84,7 +84,7 @@ export default function ManagerComponent() {
         gsap.from(self.selector("#texts-parent"), {
           scrollTrigger: {
             trigger: "#image-parent",
-            start: "bottom bottom",
+            start: "top 75%",
             toggleActions: "play none none reverse",
           },
           opacity: 0,

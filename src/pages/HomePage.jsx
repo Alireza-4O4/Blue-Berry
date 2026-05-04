@@ -1,3 +1,4 @@
+import Articles from "../components/Articles/Articles";
 import Categories from "../components/Categories/Categories";
 import CategoryImage from "../components/CategoryImage/CategoryImage";
 import CategoryText from "../components/CategoryText/CategoryText";
@@ -80,6 +81,12 @@ export default function HomePage() {
         <section id="manager-section">
           <div className="container mx-auto px-4 sm:px-14 md:px-10 lg:px-4 py-20 lg:py-28">
             <ManagerComponent />
+          </div>
+        </section>
+
+        <section id="articles-section">
+          <div className="container mx-auto px-4 sm:px-14 md:px-10 lg:px-4 py-20 lg:py-28">
+            <Articles />
           </div>
         </section>
       </main>

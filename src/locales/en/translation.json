@@ -109,5 +109,20 @@
         "managerName": "Isabella Oliver",
         "manager": "Manager",
         "description": "We're thrilled that you've visited our store! We're committed to providing you with the best products at high quality and affordable prices. We believe that your satisfaction with your purchase is our top priority. If you have any questions or need assistance, please don't hesitate to contact us. We're always here to help and strive to make your shopping experience the best it can be."
+    },
+    "articlesSection": {
+        "box1": {
+            "text": "Marketing Guide: 5 Steps to Success."
+        },
+        "box2": {
+            "text": "Best way to solve business deal issue."
+        },
+        "box3": {
+            "text": "Business ideas to grow your business."
+        },
+        "box4": {
+            "text": "31 customer stats know in 2020."
+        },
+        "organic": "organic"
     }
 }
